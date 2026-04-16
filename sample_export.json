@@ -1,0 +1,32 @@
+[
+  {
+    "id": "chat1",
+    "title": "Introduzione a Python",
+    "create_time": 1713000000,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Cosa sono i decoratori in Python?"
+      },
+      {
+        "role": "assistant",
+        "content": "I decoratori sono funzioni che modificano il comportamento di altre funzioni. Si applicano con la sintassi @decorator_name prima della definizione della funzione."
+      }
+    ]
+  },
+  {
+    "id": "chat2",
+    "title": "Machine Learning",
+    "create_time": 1713100000,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Spiega la differenza tra overfitting e underfitting."
+      },
+      {
+        "role": "assistant",
+        "content": "Overfitting: il modello impara troppo bene i dati di training, incluso il rumore. Underfitting: il modello e troppo semplice per catturare la struttura dei dati."
+      }
+    ]
+  }
+]

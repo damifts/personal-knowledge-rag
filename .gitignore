@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Weaviate embedded data
+weaviate_data/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# Environment variables
+.env
+
+# Docker volumes
+docker-compose.override.yml
+
+# Exported data (may contain personal info)
+*.json
+!sample_export.json
