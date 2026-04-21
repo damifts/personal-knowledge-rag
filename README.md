@@ -2,6 +2,14 @@
 
 Sistema RAG (Retrieval-Augmented Generation) personale basato su export ChatGPT, PDF e DOCX. Funziona interamente in locale, senza necessità di API esterne (eccetto Ollama per il modello LLM).
 
+## ⚡ Quick Start
+
+```bash
+uv sync
+docker-compose up -d  # opzionale
+uv run streamlit run app.py --server.fileWatcherType none
+```
+
 ## 🚀 Prerequisiti
 
 - [Python 3.10+](https://www.python.org/downloads/)
